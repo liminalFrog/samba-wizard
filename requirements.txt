@@ -1,0 +1,16 @@
+# No external dependencies required - uses only Python standard library
+# The script uses the built-in curses module and standard library modules:
+# - curses (for terminal UI)
+# - json (for configuration import/export)
+# - os (for system operations)
+# - sys (for system-specific parameters)
+# - subprocess (for executing system commands)
+# - typing (for type hints)
+
+# For development and testing (optional):
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=4.0.0
+
+# Note: This script is designed for Linux systems with Python 3.6+
+# The curses module is included in Python standard library on Unix-like systems
